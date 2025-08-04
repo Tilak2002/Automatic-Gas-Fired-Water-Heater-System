@@ -1,0 +1,13 @@
+The gas fired water heater provides a facility of hot water for 365 days and 24 hours each. It is being demanded on top of solar based water heaters as we can't get solar energy consistently during monsoon and winter seasons.
+There are three ways to switch On/Off the heater system: Manual, Semi-Automatic and Fully Automatic.
+In manual system, the costumers have to go to the place where the system is installed (probably the terrace) to perform the switching operation when required.
+In semi-automatic system, there is a controller board having switches to control temperature and a digital display.
+In automatic system also, there is a controller board with a display having switches to control temperature and set timings according to the need, so that the system will perform On/Off operations as per the timings automatically.
+
+Now the problem with this system is that the controller board is expensive, and also it is imported from other city so it is not easy to provide maintenance.
+
+We have a solution to this problem. We will use IoT technology and integrate it with Web Development. This type of system is less expensive and is easy to maintain. Also it provides some additional features:
+We can set the temperature as well as the timings from our device(i.e mobile and computers).
+Also we don't have to go to the roof for accessing the controller board (i.e we can control it from wherever we are in the range). This way the solution provides portability.
+
+For the IoT technology, we will use ESP8266(or ESP32) Wifi-chip on NodeMCU board, Arduino IDE for coding. For website development, we will use HTML,CSS,JS,Bootstrap and PHP-MySQL for backend(if needed).
